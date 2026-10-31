@@ -68,7 +68,9 @@ The model uses a two-stage architecture:
 
 ## License
 
-Please refer to the model license for usage terms and conditions.
+The code in this repository is licensed under the [Apache License 2.0](LICENSE).
+
+The model weights are not covered by this license. [canopylabs/orpheus-3b-0.1-ft](https://huggingface.co/canopylabs/orpheus-3b-0.1-ft) is released under the [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) license.
 
 ## Acknowledgments
 
